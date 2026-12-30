@@ -18,6 +18,23 @@ System Administration Engineer at TCS · Mumbai, India
 
 I work on ServiceNow development and administration, and automate repetitive tasks with JavaScript, Python and PowerShell. I am deepening my ITOM skills with the goal of becoming a ServiceNow Architect.
 
+## Career Roadmap
+
+```mermaid
+flowchart TD
+    A["✅ CSA"] --> B["✅ CAD"]
+    B --> C["✅ CIS: CMDB & CSDM<br/>✅ CIS: Discovery"]
+    C --> D["🎯 ITOM specialisation"]
+    D --> E["Senior Developer"]
+    E --> F["Solution Architect"]
+    F --> G["CTA"]
+    G --> H["ServiceNow Architect"]
+    classDef done fill:#1f6f43,stroke:#62d84e,color:#ffffff
+    classDef next fill:#9a6700,stroke:#f2cc60,color:#ffffff
+    class A,B,C done
+    class D next
+```
+
 ## Certifications
 
 | Provider | Certification |
@@ -31,6 +48,28 @@ I work on ServiceNow development and administration, and automate repetitive tas
 | **Anthropic** | Certified Associate |
 
 **Program:** McKinsey Forward
+
+## Skills at a Glance
+
+```mermaid
+mindmap
+  root((Saif Ali))
+    ServiceNow
+      Administration
+      Development
+      CMDB and CSDM
+      Discovery
+    Automation
+      JavaScript
+      Python
+      PowerShell
+    Cloud
+      AWS
+      Azure
+    Data
+      DP-600
+      SQL databases
+```
 
 ## Technical Skills
 
